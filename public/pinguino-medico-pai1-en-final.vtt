@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.700
+Can a simple eight-factor model beat a population average
+
+2
+00:00:03.700 --> 00:00:06.500
+and stay calibrated for high-risk patients?
+
+3
+00:00:06.900 --> 00:00:10.200
+In real clinics, guessing the average causes undertreatment—
+
+4
+00:00:10.500 --> 00:00:13.100
+so I tested this for Pingüino Médico.
+
+5
+00:00:13.600 --> 00:00:18.800
+I locked 30% of 3,803 Framingham patients away,
+
+6
+00:00:19.200 --> 00:00:22.100
+then compared a 1-parameter Bernoulli baseline
+
+7
+00:00:22.100 --> 00:00:26.150
+against a 9-parameter logistic regression of 8 clinical factors.
+
+8
+00:00:26.450 --> 00:00:29.450
+I guessed overconfidence and smoking first—
+
+9
+00:00:29.800 --> 00:00:34.250
+yet systolic pressure beat smoking, and BMI acted through mediators.
+
+10
+00:00:34.700 --> 00:00:36.450
+Opening the locked test set:
+
+11
+00:00:36.450 --> 00:00:42.100
+score jumps +25.32 log-10 likelihood with no overfitting.
+
+12
+00:00:42.450 --> 00:00:44.550
+Surprise — it is calibrated:
+
+13
+00:00:44.850 --> 00:00:49.950
+average gap 2.55 points vs. 9.98 for Bernoulli.
+
+14
+00:00:50.300 --> 00:00:54.400
+I'm confident internally, but real clinics require recalibrating
+
+15
+00:00:54.400 --> 00:00:57.800
+with kidney function, LDL targets, and statins.

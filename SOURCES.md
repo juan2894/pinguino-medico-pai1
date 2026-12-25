@@ -1,0 +1,8 @@
+# Sources
+
+Every dataset and outside scientific reference used in this project, its origin, and its license:
+
+| Data / Source | Where it came from | License |
+| --- | --- | --- |
+| `src/stanford-app/framingham_data.json` *(identical to `app/framingham_data.json` submitted to Stanford; cleaned & standardized from `framingham.csv`, 3,803 complete rows of 4,240 raw rows; deterministic 70% train / 30% stratified locked test set, seed `20261129`)* | Framingham Heart Study public teaching subset originally from the National Heart, Lung, and Blood Institute (NHLBI / BioLINCC: https://biolincc.nhlbi.nih.gov/studies/framcohort/), downloaded from public GitHub mirror https://github.com/GauravPadawe/Framingham-Heart-Study (via jsDelivr CDN: https://cdn.jsdelivr.net/gh/GauravPadawe/Framingham-Heart-Study@master/framingham.csv) | Educational / academic research use only (NHLBI Framingham public teaching subset; not for commercial or clinical diagnostic use) |
+| External calibration reference: *External validation and comparison of six cardiovascular risk prediction models in the Prospective Urban Rural Epidemiology (PURE)-Colombia study* (3,802 adults aged 40–69, mean 13.2-year follow-up; Framingham Risk Score overestimated risk in men by up to 72% and required local recalibration) | *European Journal of Preventive Cardiology* (May 2025) · PubMed: https://pubmed.ncbi.nlm.nih.gov/39041366/ · PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12066169/ · DOI: https://doi.org/10.1093/eurjpc/zwae242 (cited strictly in external validity discussion; not used in model fitting) | Published academic research (cited for clinical interpretation only) |
